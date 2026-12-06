@@ -4,7 +4,7 @@ This repository contains data and code to the article titled “Left at the Curb
 
 **Data**
 
-My reporting drew from two datasets: MTA NYCT Paratransit Customer Complaints and MTA NYCT Paratransit Ride Time.
+My reporting drew from two datasets: <a href="https://data.ny.gov/Transportation/MTA-NYCT-Paratransit-Customer-Complaints-Beginning/re4e-8rv8/about_data">MTA NYCT Paratransit Customer Complaints</a> and <a href="https://catalog.data.gov/dataset/mta-nyct-paratransit-ride-time-beginning-2024">MTA NYCT Paratransit Ride Time</a>.
 
 The resulting piece relies on data from February 2024 to September 2026. The MTA has publicly available complaints and ride time data dating back to 2016, but it only began sorting by specific complaint types and provider types in February 2024. I focused on data from recent years, and particularly from this year, because I wanted my reporting to have a higher degree of detail and focus on current developments in the Access-A-Ride customer experience.
 
